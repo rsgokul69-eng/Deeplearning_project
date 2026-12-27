@@ -1,17 +1,17 @@
-# Deep Learning Project – 
+Problem Description – Road Traffic Accident Severity Prediction
+Road traffic accidents are a major public safety concern that can result in serious injuries, loss of life, and significant economic damage. Predicting the severity of road accidents is important for improving road safety, identifying risk factors, and supporting preventive measures.
 
-## Project Overview
+The Road Traffic Accident Severity Prediction project aims to develop an Artificial Neural Network (ANN) model that predicts the severity of road accidents using historical accident data collected from police departments in Addis Ababa, Ethiopia, between 2017 and 2020.
 
-This project focuses on predicting employee attrition using Artificial Neural Networks (ANN). The objective is to analyze employee-related data and predict whether an employee is likely to leave the organization.
+The dataset contains 12,316 records and 32 columns, including information about drivers, vehicles, road conditions, weather conditions, lighting conditions, and other accident-related circumstances.
 
-The project explores data preprocessing, neural network development, model experimentation, performance evaluation, and model persistence.
+The target variable, Accident_severity, contains three classes:
+- Slight Injury
+- Serious Injury
+- Fatal Injury
+The project is formulated as a multiclass classification problem, where the ANN model learns patterns from the available accident-related features to predict the severity category of an accident.
 
-## Project Objectives
+The main objective is to build, train, and evaluate an ANN model that can accurately classify accident severity and identify patterns associated with severe accidents. The model's predictions could help support road safety analysis, accident prevention strategies, and better decision-making by traffic authorities.
 
-- Prepare and analyze the employee attrition dataset.
-- Build and train an Artificial Neural Network (ANN).
-- Experiment with different neural network architectures and hyperparameters.
-- Evaluate model performance using appropriate evaluation metrics.
-- Save and reload the trained model.
-- Integrate all team members' contributions using GitHub.
+Expected Outcome: A trained ANN classification model capable of predicting whether a road accident is likely to result in slight, serious, or fatal injuries based on the available accident information.
 
