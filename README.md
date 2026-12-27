@@ -1,34 +1,65 @@
-Problem Description – Road Traffic Accident Severity Prediction
-Road traffic accidents are a major public safety concern that can result in serious injuries, loss of life, and significant economic damage. Predicting the severity of road accidents is important for improving road safety, identifying risk factors, and supporting preventive measures.
+# Road Traffic Accident Severity Prediction Using ANN
 
-The Road Traffic Accident Severity Prediction project aims to develop an Artificial Neural Network (ANN) model that predicts the severity of road accidents using historical accident data collected from police departments in Addis Ababa, Ethiopia, between 2017 and 2020.
+### Project Overview
 
-The dataset contains 12,316 records and 32 columns, including information about drivers, vehicles, road conditions, weather conditions, lighting conditions, and other accident-related circumstances.
+Road traffic accidents are a major public safety concern, often resulting in severe injuries, loss of life, and economic consequences. Predicting accident severity can help identify critical risk factors and support data-driven road safety decisions.
 
-The target variable, Accident_severity, contains three classes:
-- Slight Injury
-- Serious Injury
-- Fatal Injury
-The project is formulated as a multiclass classification problem, where the ANN model learns patterns from the available accident-related features to predict the severity category of an accident.
+This project focuses on developing an **Artificial Neural Network (ANN)** model to predict the severity of road traffic accidents using historical accident data collected from police records in Addis Ababa, Ethiopia (2017–2020).
 
-The main objective is to build, train, and evaluate an ANN model that can accurately classify accident severity and identify patterns associated with severe accidents. The model's predictions could help support road safety analysis, accident prevention strategies, and better decision-making by traffic authorities.
+Using the **Road Traffic Accident Dataset**, consisting of 12,316 records and 32 columns, the model analyzes various factors, including driver characteristics, vehicle conditions, road environments, weather, lighting, and other accident-related circumstances.
 
-Expected Outcome: A trained ANN classification model capable of predicting whether a road accident is likely to result in slight, serious, or fatal injuries based on the available accident information.
+### Project Objective
 
-Project Description – Road Traffic Accident Severity Prediction Using ANN
-Road traffic accidents are a major public safety concern, resulting in injuries and fatalities. Predicting accident severity helps identify risk factors and supports better road safety measures.
+To build, train, and optimize an ANN-based multiclass classification model that predicts accident severity across three categories:
 
-This project aims to develop an Artificial Neural Network (ANN) model using the Road Traffic Accident Dataset of Addis Ababa, Ethiopia (2017–2020), containing 12,316 records and 32 columns related to drivers, vehicles, road conditions, weather, and lighting conditions.
+- **Slight Injury**
+- **Serious Injury**
+- **Fatal Injury**
 
-The project involves data preprocessing, exploratory data analysis, feature encoding, and scaling, followed by developing and training an ANN model to classify accidents into three categories: Slight Injury, Serious Injury, and Fatal Injury.
+The project explores different neural network architectures, activation functions, loss functions, and optimization techniques to improve prediction performance, model generalization, and classification accuracy.
 
-Different neural network architectures, activation functions, loss functions, and optimization techniques will be experimented with to improve model performance. The models will be evaluated using classification metrics and visualizations to identify the best-performing model and assess overfitting and generalization.
+### Project Workflow
 
-Finally, the best model will be saved, loaded, and tested with new predictions, with GitHub used for collaborative development and version control.
-Project Workflow
-1. Module 1 – Data Preparation and Exploratory Analysis
-2. Module 2 – Base Neural Network Creation and Training
-3. Module 3 – Model Experimentation
-4. Module 4 – Evaluation Analysis and Data Visualization
-5. Module 5 – Model Persistence and GitHub Integration
+The project is organized into five collaborative modules:
+
+| Module | Description |
+|---|---|
+| **Module 1** | Data Preparation & Exploratory Data Analysis |
+| **Module 2** | Base Neural Network Creation & Training |
+| **Module 3** | Model Experimentation & Optimization |
+| **Module 4** | Model Evaluation & Data Visualization |
+| **Module 5** | Model Persistence & GitHub Integration |
+
+### Technologies & Tools
+
+- **Programming Language:** Python
+- **Deep Learning:** TensorFlow / Keras
+- **Data Processing:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **Development Environment:** Google Colab, Jupyter Notebook
+- **Version Control & Collaboration:** Git, GitHub
+
+### Model Evaluation
+
+The trained ANN models are evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
+- Training and Validation Accuracy/Loss Curves
+
+These evaluation techniques help compare model performance, identify overfitting, and determine the most effective neural network architecture.
+
+### Expected Outcome
+
+A trained and optimized Artificial Neural Network capable of classifying road traffic accidents into slight, serious, and fatal injury categories based on accident-related features.
+
+The project aims to demonstrate how deep learning can contribute to road safety analysis, risk identification, accident prevention strategies, and informed decision-making by traffic authorities.
+
+### Collaborative Development
+
+This project follows a **five-module collaborative development approach**, with GitHub branches, commits, and pull requests used to manage individual contributions and integrate completed modules into the main repository.
 
