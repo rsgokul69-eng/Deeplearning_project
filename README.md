@@ -133,11 +133,11 @@ The trained ANN model is saved using the appropriate model-saving format and can
 
 | Module | Member Name | Contribution |
 |---|---|---|
-| Module 1 | Harisanker S Paleri | Data Understanding and EDA |
-| Module 2 | Ashmi Fathima S | Feature Separation and Train-Test Split |
-| Module 3 | Arya R.B | Numerical Preprocessing |
-| Module 4 | Mahadevan M | Categorical Encoding |
-| Module 5 | Gokul R.S | ANN Model Development and Evaluation |
+| Module 1 | Harisanker S Paleri | Data preparation and exploratory analysis |
+| Module 2 | Ashmi Fathima S | Base neural network creation and training |
+| Module 3 | Arya R.B | Model experimentation (hidden layers, neurons, loss functions, activation functions) |
+| Module 4 | Mahadevan M | Evaluation analysis and data visualization |
+| Module 5 | Gokul R.S | Model persistence and GitHub integration |
 
 ## Expected Outcome
 
